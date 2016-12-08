@@ -8,10 +8,9 @@ Skiss 2.0
 
 HTML-sidor
 * Hem / Förstasida
-* Fakta om produkten
+* Fakta
 * Om oss
 * Beställ nu
-* Galleri
 
 Ideer
 * GIF-bakgrund
