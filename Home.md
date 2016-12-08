@@ -1,18 +1,18 @@
-Welcome to the Projekt-Hype wiki!
+# Welcome to the Projekt-Hype wiki!
 
-Skiss 1.0
+## Skiss 1.0
 ![](http://i.imgur.com/ZkWjqHC.png)
 
-Skiss 2.0
+## Skiss 2.0
 ![](http://i.imgur.com/XeUYPMz.png)
 
-HTML-sidor
+## HTML-sidor
 * Hem / Förstasida
 * Fakta
 * Om oss
 * Beställ nu
 
-Ideer
+## Ideer
 * GIF-bakgrund
 * Skarpa minimalistiska fonter
 * avrundade kanter
